@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ОИТ — мини-лендинг</title>
+  <meta name="description" content="Реферат, этапы работы, результаты и документы для скачивания." />
+
+  <!-- Другие шрифты (внешние, но файлов всё равно 2) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Sticky header with burger (CSS-only) -->
+  <header class="topbar" id="top">
+    <div class="wrap topbar__row">
+      <a class="logo" href="#home" aria-label="На главную">
+        <span class="logo__mark" aria-hidden="true">◼</span>
+        <span class="logo__text">
+          <span class="logo__title">ОИТ</span>
+          <span class="logo__subtitle">персональный сайт</span>
+        </span>
+      </a>
+
+      <!-- checkbox hack -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Открыть меню" aria-controls="site-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </label>
+
+      <nav class="nav" id="site-nav" aria-label="Навигация">
+        <a class="nav__link" href="#home">Главная</a>
+        <a class="nav__link" href="#referat">Реферат</a>
+        <a class="nav__link" href="#stages">Этапы</a>
+        <a class="nav__link" href="#results">Результаты</a>
+        <a class="nav__link" href="#docs">Документы</a>
+      </nav>
+
+      <!-- overlay to close menu on mobile -->
+      <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="wrap hero__grid">
+        <div class="hero__content">
+          <p class="pill">учебный проект • ОИТ</p>
+          <h1 class="hero__title">
+            Грищенко Антон<br />
+            Информационные технологии
+          </h1>
+          <p class="hero__lead">
+            Использование информационных технологий для исследования заноса твёрдых частиц в сальниковую камеру
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#referat">Перейти к реферату</a>
+            <a class="btn btn--ghost" href="#docs">Скачать документы</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="meta">
+              <div class="meta__k">Формат</div>
+              <div class="meta__v">HTML + CSS</div>
+            </div>
+            <div class="meta">
+              <div class="meta__k">Публикация</div>
+              <div class="meta__v">GitHub Pages</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="poster">
+            <div class="poster__ring"></div>
+            <div class="poster__card">
+              <div class="poster__cap">Тема</div>
+              <div class="poster__big">Занос твёрдых частиц в сальниковую камеру</div>
+              <div class="poster__small">ИТ + CFD/CAE инструменты (ANSYS)</div>
+            </div>
+            <div class="poster__note">
+              <div class="poster__cap">Разделы</div>
+              <ul class="poster__list">
+                <li>Реферат</li>
+                <li>Этапы работы</li>
+                <li>Результаты</li>
+                <li>Документы</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scrollhint" href="#referat" aria-label="Прокрутить вниз">
+        <span class="scrollhint__dot"></span>
+      </a>
+    </section>
+
+    <!-- Referat -->
+    <section class="section" id="referat">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="section__title">Реферат</h2>
+          <p class="section__desc">
+            Краткая структура и цель работы.
+          </p>
+        </header>
+
+        <div class="paper">
+          <div class="paper__main">
+            <h3 class="paper__title">О чем работа</h3>
+            <p>
+              В работе рассмотрено применение современных информационных технологий к задаче анализа и 
+			  оптимизации плунжерного насоса, перекачивающего высокотемпературный угле-масляный шлам. 
+			  Особое внимание уделено защите сальникового узла от проникновения твёрдых частиц и, как следствие, 
+			  от абразивного износа. На основе проведённого аналитического обзора литературы показано, 
+			  что методы вычислительной гидродинамики широко используются для исследования шламовых потоков и 
+			  эрозии в насосах, однако область сальниковых камер плунжерных насосов, работающих в условиях 
+			  высоких температур и давлений, освещена недостаточно. Это обосновывает актуальность применения 
+			  численного моделирования именно к этой части конструкции.
+			  
+            </p>
+            
+
+            <div class="callout">
+              <div class="callout__tag">Ключевая идея</div>
+              <div class="callout__text">
+                ИТ-инструменты являются эффективными для решения практических задач по повышению 
+				надёжности и долговечности высокотемпературных плунжерных насосов.
+              </div>
+            </div>
+          </div>
+
+          <aside class="paper__side">
+            <h3 class="paper__title">Содержание</h3>
+            <ol class="outline">
+              <li>Введение</li>
+              <li>Аналитический обзор литературы</li>
+              <li>Применение ИТ при моделировании гидродинамической защиты сальниковой камеры</li>
+              <li>Результаты численного исследования</li>
+              <li>Заключение</li>
+            </ol>
+
+            <div class="chips">
+              <span class="chip">ANSYS</span>
+              <span class="chip">CFD-моделирование</span>
+              <span class="chip">Анализ данных</span>
+			  <span class="chip">Твёрдые частицы</span>
+			  <span class="chip">Гмдродинамика</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stages -->
+    <section class="section section--tint" id="stages">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="section__title">Этапы выполнения работы</h2>
+          <p class="section__desc">
+            Что делалось по шагам: от планирования до оформления сайта.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <article class="step">
+            <div class="step__num">01</div>
+            <div class="step__body">
+              <h3 class="step__title">Планирование</h3>
+              <p class="step__text">
+                Определение целей, задач и структуры реферата. Составление плана выполнения.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step__num">02</div>
+            <div class="step__body">
+              <h3 class="step__title">Исследование литературы</h3>
+              <p class="step__text">
+                Изучение подходов к решению подобных задач. Анализ статей, ресурсов и примеров.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step__num">03</div>
+            <div class="step__body">
+              <h3 class="step__title">Моделирование</h3>
+              <p class="step__text">
+                Создание модели в ANSYS, подбор параметров по данным исследований и решение задачи.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step__num">04</div>
+            <div class="step__body">
+              <h3 class="step__title">Работа с текстом</h3>
+              <p class="step__text">
+                Подготовка текста реферата: оформление, правки, структура, проверка.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step__num">05</div>
+            <div class="step__body">
+              <h3 class="step__title">Презентация</h3>
+              <p class="step__text">
+                Создание слайдов по плану работы: цель → метод → результаты → выводы.
+              </p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step__num">06</div>
+            <div class="step__body">
+              <h3 class="step__title">Персональный сайт</h3>
+              <p class="step__text">
+                Верстка лендинга, стилизация, якорная навигация, проверка отображения на телефоне.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="section" id="results">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="section__title">Результаты работы</h2>
+          <p class="section__desc">
+            Итоговые пункты и объяснение выводов.
+          </p>
+        </header>
+
+        <div class="result-grid">
+          <article class="result">
+            <h3 class="result__title">Достигнутые цели</h3>
+            <ul class="checklist">
+              <li>Написан реферат</li>
+              <li>Создана презентация</li>
+              <li>Создан функциональный сайт</li>
+            </ul>
+          </article>
+
+          <article class="result result--accent">
+            <h3 class="result__title">Выводы</h3>
+            <p>
+              Практическая значимость работы заключается в возможности уже на стадии проектирования обоснованно выбирать
+			  концентрическую компоновку и использовать численное моделирование в ANSYS Fluent 
+			  как виртуальный стенд для дальнейшей геометрической оптимизации.
+            </p>
+            <p>
+              Информационные технологии являются эффективным инструментом для решения практических задач по повышению надёжности и 
+			  долговечности высокотемпературных плунжерных насосов.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Docs -->
+    <section class="section section--tint" id="docs">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="section__title">Документы</h2>
+          <p class="section__desc">
+            Скачивание файлов. 
+          </p>
+        </header>
+
+        <div class="docs">
+          <article class="doc">
+            <div class="doc__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="40" height="40">
+                <path d="M14 10h24l12 12v32a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="currentColor" opacity=".16"/>
+                <path d="M38 10v12a2 2 0 0 0 2 2h12" fill="none" stroke="currentColor" stroke-width="4"/>
+                <path d="M18 44l6-18 6 18 6-18 6 18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="doc__title">Полный текст реферата</h3>
+            <p class="doc__meta">Формат: DOCX</p>
+            <a class="btn btn--primary btn--wide" href="docs/referat.docx" download>
+              Скачать реферат
+            </a>
+            <p class="doc__hint">Файл: <span class="mono">docs/referat.docx</span></p>
+          </article>
+
+          <article class="doc">
+            <div class="doc__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="40" height="40">
+                <path d="M14 10h24l12 12v32a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="currentColor" opacity=".16"/>
+                <path d="M38 10v12a2 2 0 0 0 2 2h12" fill="none" stroke="currentColor" stroke-width="4"/>
+                <path d="M22 44V26h10a6 6 0 0 1 0 12H22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M38 44V26h8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="doc__title">Презентация к реферату</h3>
+            <p class="doc__meta">Формат: PPTX</p>
+            <a class="btn btn--primary btn--wide" href="docs/presentation.pptx" download>
+              Скачать презентацию
+            </a>
+            <p class="doc__hint">Файл: <span class="mono">docs/presentation.pptx</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div class="footer__text">
+        <div class="footer__title">Реферат по основам информационных технологий</div>
+        <div class="footer__sub">
+          Выполнил: <strong>Грищенко А.С. </strong> • ММФ, кафедра Теоретической и Прикладной Механики
+        </div>
+      </div>
+
+      <a class="backtop" href="#top" aria-label="Наверх">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
